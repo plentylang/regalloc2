@@ -15,6 +15,7 @@ const OPTIONS: func::Options = func::Options {
     reftypes: true,
     callsite_ish_constraints: true,
     cold_blocks: true,
+    exit_blocks: true,
     ..func::Options::DEFAULT
 };
 
